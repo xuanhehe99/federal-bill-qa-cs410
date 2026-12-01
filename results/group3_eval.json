@@ -1,0 +1,362 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "Can I make my bank delete the personal information it has about me?",
+    "answer": "Yes, you can request your bank to delete the personal information it holds about you. Under the provisions added by HR 1165, a financial institution is required to delete nonpublic personal information upon an authorized request from an individual with whom it has a customer or consumer relationship [1][2]. The institution must respond within 45 business days. \n\nHowever, there are exceptions where deletion is not required, such as if the information is needed to comply with legal obligations, resolve disputes under the Fair Credit Reporting Act, or for purposes outlined in section 502(e) of the Gramm-Leach-Bliley Act [1][2]. Additionally, for inactive accounts (those not used for 1 year), the institution must notify the individual of their right to request deletion and resend the notice annually if the account remains inactive [1][2]. \n\nTo proceed, you would need to submit an authorized request, and the bank must comply unless an exception applies.",
+    "citations": [
+      "118th Congress, HR 1165, ih, section 8.",
+      "118th Congress, HR 1165, rh, section 7.",
+      "118th Congress, S 1418, rs, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q02",
+    "question": "Is my bank allowed to share my financial data with a foreign government?",
+    "answer": "Under HR 7520, it is unlawful for a **data broker** to transfer **sensitive data** of a U.S. individual to a **foreign adversary country** or an entity controlled by one [1](#1), [3](#3). If your bank is classified as a data broker (e.g., it sells or transfers financial data it did not collect directly), sharing such data with a foreign adversary would violate this prohibition. However, banks may qualify as **service providers** under certain exclusions, which could exempt them from the definition of \"data broker\" [1](#1), [3](#3). \n\nThe determination hinges on:  \n1. Whether the foreign government is a \"foreign adversary country\" (defined in 10 U.S.C. \u00a7 4872(d)(2)).  \n2. Whether the bank is acting as a **service provider** (e.g., offering financial services rather than selling data).  \n\nIf the foreign government is an adversary and the bank is not a service provider, sharing financial data would be prohibited. If the bank is a service provider or the foreign government is not an adversary, the restriction may not apply. For clarity, the bill does not explicitly address banks as service providers, so the answer depends on these contextual factors.",
+    "citations": [
+      "118th Congress, HR 7520, ih, section 2.",
+      "118th Congress, HR 7520, rh, section 2.",
+      "118th Congress, HR 7520, eh, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q03",
+    "question": "Would posting someone's home address online to harass them become a federal crime?",
+    "answer": "Yes, posting someone's home address online with the intent to harass them would constitute a federal crime under the provisions of HR 2701 (118th Congress, section 6.881). This section prohibits the intentional disclosure of personal information via interstate or foreign commerce to threaten, intimidate, harass, or place someone in fear of death or serious bodily injury. A home address qualifies as \"personal information\" under the definition provided in the bill, as it is linked to a specific individual [1]. The act of sharing such information for harassment purposes meets the criteria for the criminal offense outlined in 18 U.S.C. \u00a7 881, which carries penalties of fines and/or up to 5 years' imprisonment. \n\nSources: [1]",
+    "citations": [
+      "118th Congress, HR 2701, ih, section 6.",
+      "118th Congress, S 1418, rs, section 2.",
+      "118th Congress, S 2073, eas, title II Children and Teen's Online Privacy / section 201."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q04",
+    "question": "Would a new federal agency be created just to enforce online privacy rules?",
+    "answer": "Yes, a new federal agency would be created to enforce online privacy rules. Specifically, **Title III of HR 2701** establishes the **Digital Privacy Agency** (referred to as the \"Agency\" in the text), which is tasked with enforcing federal privacy laws and coordinating with other agencies to ensure consistent enforcement [1]. \n\nThe passage explicitly states that the Agency would assume authority previously held by the Commission, including rulemaking, guideline issuance, and enforcement of federal privacy laws, as well as enforcement of rules under the Federal Trade Commission Act related to privacy issues [1]. This indicates the creation of a dedicated federal entity for online privacy enforcement. \n\nOther bills (e.g., HR 7891 and S 2073) focus on specific provisions like children's online safety but do not mention creating a new agency for general privacy enforcement [2][3]. \n\nThus, the answer is **yes**, based on the creation of the Digital Privacy Agency under HR 2701.",
+    "citations": [
+      "118th Congress, HR 2701, ih, title III Digital Privacy Agency / section 304.",
+      "118th Congress, HR 7891, ih, title I Kids Online Safety / section 113.",
+      "118th Congress, S 2073, eas, title I Keeping Kids Safe Online / subtitle A Kids Online Safety / section 113."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q05",
+    "question": "If a company's algorithm makes a decision about me, can I ask for a human to review it?",
+    "answer": "Yes, if a company's algorithm makes a decision about you that materially increases reasonably foreseeable significant privacy harms, you can request a human to review it. Under Section 105 of HR 2701, covered entities must inform you of the personal information used, provide a mechanism for human review, and conduct the review within a reasonable time [1]. Additionally, Section 101 of HR 2701 explicitly allows individuals to request human review of automated decision-making processes listed in Section 105 [2]. These provisions ensure transparency and accountability for algorithmic decisions impacting privacy.",
+    "citations": [
+      "118th Congress, HR 2701, ih, title I Individual Rights / section 105.",
+      "118th Congress, HR 2701, ih, title I Individual Rights / section 101.",
+      "118th Congress, S 1409, rs, section 13."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q06",
+    "question": "Could I sue a company myself if it misuses my personal data?",
+    "answer": "The provided bill passages do not explicitly grant individuals the right to sue companies for misusing personal data. Instead, the legislation focuses on establishing regulatory mechanisms, such as the Digital Privacy Agency (Section III) and notification requirements for data breaches (Section II). For example, Section 213 mandates that covered entities notify the Agency and affected individuals of data breaches or abuses but does not mention private litigation [2]. Similarly, Section 307 outlines complaint procedures but does not authorize individual lawsuits [1]. Enforcement appears to rely on the Agency\u2019s investigative and regulatory authority rather than private legal action. Thus, the bill does not directly enable individuals to sue companies for data misuse.",
+    "citations": [
+      "118th Congress, HR 2701, ih, title III Digital Privacy Agency / section 307.",
+      "118th Congress, HR 2701, ih, title II Requirements for Covered Entities, Service Providers, and Third Parties / section 213.",
+      "118th Congress, HR 2701, ih, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q07",
+    "question": "Do data brokers have to register with the government?",
+    "answer": "Yes, data brokers must register with the government under certain conditions. Specifically, **Section 112(c)(1)** of HR 8818 requires entities that acted as data brokers with respect to **more than 5,000 individuals or devices** to register with the Commission (likely the Federal Trade Commission) by January 31 of the following calendar year [1]. Registration involves paying a $100 fee and providing detailed information about the data broker\u2019s operations, contact details, and mechanisms for consumer rights [1]. \n\nThis requirement is further contextualized by HR 7520, which defines \"data broker\" and ties the Federal Trade Commission\u2019s enforcement authority to provisions in the Federal Trade Commission Act [2]. Thus, registration is mandatory for qualifying data brokers.",
+    "citations": [
+      "118th Congress, HR 8818, ih, title I American Privacy Rights / section 112.",
+      "118th Congress, HR 7520, ih, section 2.",
+      "118th Congress, HR 7520, rh, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q08",
+    "question": "Is there a single setting I could use to opt out of targeted ads on every website?",
+    "answer": "Yes, the legislation mandates the creation of a **single interface** for opting out of targeted ads across websites. Under **HR 8818, section 106(b)**, the Commission is required to establish \"universal opt-out mechanisms\" (e.g., global privacy signals like browser settings) that allow individuals to exercise opt-out rights through one interface [1]. This would enable a single setting to manage opt-outs for targeted advertising across multiple websites. \n\nHowever, the specific technical implementation (e.g., browser integration) is left to regulatory guidelines under this provision.",
+    "citations": [
+      "118th Congress, HR 8818, ih, title I American Privacy Rights / section 106.",
+      "118th Congress, S 1418, is, section 3.",
+      "118th Congress, S 1418, is, section 6."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q09",
+    "question": "Would online companies owe users a legal duty not to use their data against them?",
+    "answer": "Yes, online companies would owe users a legal duty not to use their data against them, as outlined in **S 744, section 3(b)(2)**, which establishes the **duty of loyalty**. This provision prohibits online service providers from using individual identifying data or derived data in ways that benefit the provider at the user's detriment, such as causing reasonably foreseeable and material harm or being highly offensive to a reasonable user [1]. This duty explicitly prevents companies from exploiting user data to the user's disadvantage. \n\nOther bills like **HR 7891** and **S 2073** focus on transparency and user control over algorithmic content curation but do not directly address the broader legal duty to refrain from using data against users [2], [3]. Thus, the key legal obligation stems from **S 744**.",
+    "citations": [
+      "118th Congress, S 744, is, section 3.",
+      "118th Congress, HR 7891, ih, title II Filter Bubble Transparency / section 202.",
+      "118th Congress, S 2073, eas, title I Keeping Kids Safe Online / subtitle B Filter Bubble Transparency / section 121."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q10",
+    "question": "Can data brokers sell Americans' sensitive personal data to China?",
+    "answer": "Under HR 7520, it is unlawful for a data broker to sell, transfer, or otherwise make available personally identifiable sensitive data of U.S. individuals to a \"foreign adversary country\" or an entity controlled by a foreign adversary [1][2][3]. The term \"foreign adversary country\" is defined in section (4) of the bill as a country specified in **section 4872(d)(2) of title 10, U.S. Code** [2]. While the exact list of countries in that section is not provided in the passage, U.S. legislation often designates adversarial nations like China under such provisions [2]. \n\nAssuming China is included in the list of foreign adversary countries under section 4872(d)(2), data brokers would be prohibited from transferring U.S. individuals' sensitive data to China. Additionally, the bill defines \"data broker\" to exclude entities acting as service providers or transmitting data at the request of individuals [1][2][3], but this does not override the prohibition on transfers to foreign adversaries. \n\nThus, **yes**, the bill prohibits data brokers from selling Americans' sensitive personal data to China if China is classified as a foreign adversary under the referenced section.",
+    "citations": [
+      "118th Congress, HR 7520, eh, section 2.",
+      "118th Congress, HR 7520, ih, section 2.",
+      "118th Congress, HR 7520, rfs, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q11",
+    "question": "Would TikTok be banned in the United States?",
+    "answer": "The bill (HR 7521) prohibits entities from distributing, maintaining, or updating \"foreign adversary controlled applications\" within U.S. borders, with penalties for violations [1]. If TikTok were classified as a \"foreign adversary controlled application\" under the bill\u2019s definition (which is not explicitly provided in the cited passages), it would be subject to this prohibition. However, the passages do not directly state whether TikTok qualifies as such an application. Exemptions exist for cases involving qualified divestitures or necessary compliance services [1]. Without explicit confirmation that TikTok meets the definition of a \"foreign adversary controlled application,\" the bill\u2019s applicability to TikTok cannot be definitively determined from the provided text. \n\nThus, the answer hinges on whether TikTok is deemed a \"foreign adversary controlled application\" under the bill\u2019s undefined criteria. The passages do not resolve this classification.",
+    "citations": [
+      "118th Congress, HR 7521, ih, section 2.",
+      "118th Congress, HR 7521, rh, section 2.",
+      "118th Congress, HR 7521, rfs, section 2."
+    ],
+    "supported": false,
+    "minicheck": "No"
+  },
+  {
+    "question_id": "Q12",
+    "question": "Where can a company go to court to challenge being banned as a foreign-adversary app?",
+    "answer": "The provided bill passages do not specify where a company can go to court to challenge being banned as a foreign-adversary app. The text focuses on prohibitions, exemptions, enforcement mechanisms, and penalties but does not address judicial remedies or jurisdiction for legal challenges [1], [2], [3]. Thus, the question cannot be answered based on the given sources.",
+    "citations": [
+      "118th Congress, HR 7521, ih, section 2.",
+      "118th Congress, HR 7521, eh, section 2.",
+      "118th Congress, HR 7521, rh, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q13",
+    "question": "Which countries count as foreign adversaries?",
+    "answer": "The bill passages specify that the **People\u2019s Republic of China, including Hong Kong**, is explicitly included as a foreign adversary unless removed by the Secretary pursuant to section 6 [2]. Other countries or regimes are designated as foreign adversaries if the Secretary determines they engage in a long-term pattern or serious instances of conduct significantly adverse to U.S. national security or the safety of U.S. persons, as outlined in section 6(a)(1) [1]. However, no additional countries are listed in the provided text. \n\nThus, **the People\u2019s Republic of China and Hong Kong are explicitly designated** as foreign adversaries under this legislation [2]. Other designations would depend on the Secretary\u2019s determination under the criteria in sections 3 and 5 of S 686, which are not detailed in the provided passages.",
+    "citations": [
+      "118th Congress, S 686, is, section 6.",
+      "118th Congress, S 686, is, section 2.",
+      "118th Congress, HR 7520, eh, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q14",
+    "question": "What penalties could someone face for violating an order under the RESTRICT Act?",
+    "answer": "Under the RESTRICT Act, penalties for violating an order depend on the specific provision referenced. For violations of regulations, orders, or directives issued under the Act, penalties could include:  \n\n1. **Civil money penalties** under HR 2701, section 406(c)(2), which could reach up to **twice the value of the transaction** involved in the violation or **$300,000**, whichever is greater [2]. For continuing violations, each day of noncompliance is treated as a separate violation [2].  \n\n2. **Prohibitions on AI deployment** under S 3312, section 208(c)(1), which may bar a critical-impact AI organization from deploying systems if the violation is intentional [3].  \n\n3. **Other remedies** such as restitution, disgorgement, or public notification under HR 2701, section 406(a)(2) [2].  \n\nThese penalties are enforced through civil actions or administrative proceedings, with mitigating factors considered (e.g., good faith, harm severity) [2][3]. Specific provisions from S 686, section 11, outline additional unlawful acts but do not specify monetary penalties [1].",
+    "citations": [
+      "118th Congress, S 686, is, section 11.",
+      "118th Congress, HR 2701, ih, title IV Enforcement / section 406.",
+      "118th Congress, S 3312, is, title II Artificial intelligence accountability / section 208."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q15",
+    "question": "Can Congress overturn the Commerce Department's decision to label a country a foreign adversary?",
+    "answer": "Yes, Congress can overturn the Commerce Department's decision to label a country a foreign adversary through a formal legislative process. Section 7 of S 686 outlines that if the Secretary designates a foreign government or regime as a foreign adversary, Congress may introduce a **joint resolution of disapproval of designation** to challenge this decision. Such a resolution is entitled to **expedited consideration** within a 60-calendar-day period after the designation. If passed, it would nullify the designation until the Secretary provides evidence for its removal [2]. This mechanism allows Congress to formally reject the Commerce Department's determination.",
+    "citations": [
+      "118th Congress, S 686, is, section 2.",
+      "118th Congress, S 686, is, section 7.",
+      "118th Congress, HR 7520, eh, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q16",
+    "question": "What harms would social media companies be required to protect kids from?",
+    "answer": "Social media companies would be required to protect kids from the following harms:  \n1. **Anxiety, depression, eating disorders, and suicidal behaviors** [3](#3).  \n2. **Substance use disorders**, including the use of narcotic drugs, tobacco products, gambling, or alcohol by minors [3](#3).  \n3. **Sexual exploitation and abuse** [3](#3).  \n4. **Addiction-like use of social media** and design factors that lead to unhealthy and harmful overuse [3](#3).  \n\nThese harms are explicitly outlined in the research mandates for social media platforms under the bill.",
+    "citations": [
+      "118th Congress, HR 6149, ih, section 1.",
+      "118th Congress, S 1409, rs, section 12.",
+      "118th Congress, S 2073, eas, title I Keeping Kids Safe Online / subtitle A Kids Online Safety / section 106."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q17",
+    "question": "What controls would parents get over their kids' social media accounts?",
+    "answer": "Parents would gain several controls over their children's social media accounts under the provisions outlined in the bill passages. Specifically:  \n1. **Affirmative Consent Requirement**: Social media platforms must obtain **affirmative consent** from a parent or guardian for minors to create accounts, using methods beyond mere attestation and considering relationship verification technologies [1](a).  \n2. **Revocation of Consent**: Parents or guardians would have the ability to **revoke consent** at any time, and platforms must **suspend, delete, or disable the minor\u2019s account** upon revocation [1](c)-(d).  \n3. **Restrictions on Data Use**: Platforms are prohibited from using or retaining personal information collected during the consent process for unrelated purposes, except to confirm consent, allow revocation, or verify compliance [1](b).  \n\nThese measures ensure parents have direct control over their children\u2019s account creation and management, with enforceable actions by platforms. The research provisions in S 2073 [3](c)-(g) do not directly address parental controls but focus on studying harms to minors.",
+    "citations": [
+      "118th Congress, HR 6149, ih, section 5.",
+      "118th Congress, HR 6149, ih, section 1.",
+      "118th Congress, S 2073, eas, title I Keeping Kids Safe Online / subtitle A Kids Online Safety / section 106."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q18",
+    "question": "Would kids under 13 be banned from using social media?",
+    "answer": "Yes, children under 13 would be banned from using social media platforms for active participation, as the bill prohibits platforms from allowing individuals under 13 to use the platform \"other than merely viewing content\" without logging in or interacting [1]. Section 4 explicitly states that platforms must ensure users are age 13 or older, effectively barring younger children from creating accounts or engaging in interactive features. Additionally, Section 5 requires parental consent for minors to create accounts, further reinforcing the restriction on under-13 users [3].",
+    "citations": [
+      "118th Congress, HR 6149, ih, section 4.",
+      "118th Congress, HR 6149, ih, section 1.",
+      "118th Congress, HR 6149, ih, section 5."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q19",
+    "question": "How would social media sites check how old their users are?",
+    "answer": "Social media platforms would check users' ages by taking \"reasonable steps beyond merely requiring attestation,\" utilizing existing age verification technologies [1]. These steps could include methods like third-party verification services, government-issued identification (though not explicitly required by the bill), or other technologies, provided they do not retain or use the data for purposes unrelated to age verification [1]. Platforms relying on the \"Pilot Program\" described in section 7 for verification would be deemed compliant if they act in good faith [1]. Additionally, platforms must ensure that unverified accounts (for new users) or accounts without age verification (for existing users created before the law's enactment) are restricted from full functionality until age verification is completed [1]. For users under 13, platforms are prohibited from allowing account creation or interaction beyond viewing content without logging in [4].",
+    "citations": [
+      "118th Congress, HR 6149, ih, section 3.",
+      "118th Congress, HR 7891, ih, title II Filter Bubble Transparency / section 201.",
+      "118th Congress, HR 6149, ih, section 4."
+    ],
+    "supported": false,
+    "minicheck": "No"
+  },
+  {
+    "question_id": "Q20",
+    "question": "Would apps be allowed to use algorithms to recommend content to teenagers?",
+    "answer": "Apps would be allowed to use algorithms to recommend content to teenagers, but with specific restrictions. Under **HR 6149**, social media platforms (and likely other online platforms) cannot use the **personal data** of individuals under 18 in algorithmic recommendation systems unless the platform knows or reasonably believes the user is 18 or older [1]. However, the bill allows for **context-based suggestions** (e.g., recommending content related to what the user is currently viewing) as long as such recommendations are not targeted based on personal data [1]. \n\nAdditionally, **HR 7891** and **S 2073** define terms like \"algorithmic ranking system\" and \"input-transparent algorithm,\" which clarify that algorithms may use **user-expressed preferences** (e.g., followed profiles, subscriptions) but explicitly exclude data like browsing history or inferred behaviors [2]. This suggests that apps could use algorithms for recommendations, provided they comply with these data-use restrictions for minors. \n\nThus, **yes**, apps can use algorithms to recommend content to teenagers, but they must avoid using personal data of under-18s in such systems.",
+    "citations": [
+      "118th Congress, HR 6149, ih, section 6.",
+      "118th Congress, HR 7891, ih, title II Filter Bubble Transparency / section 201.",
+      "118th Congress, S 2073, eas, title I Keeping Kids Safe Online / subtitle B Filter Bubble Transparency / section 120."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q21",
+    "question": "Can companies show targeted ads to teenagers based on their personal data?",
+    "answer": "Companies cannot show targeted ads to teenagers based on their personal data, as prohibited by **HR 6149, section 6(a)**. This provision explicitly bans social media platforms from using the personal data of individuals under 18 in algorithmic recommendation systems. However, the rule of construction in subsection (b) allows for non-targeted suggestions or ads based on contextual factors, not personal data [2]. \n\nAdditionally, **S 1418, section 3** expands protections for children and teens by defining \"operator\" and clarifying how personal information is handled, further reinforcing restrictions on data use for minors [3]. While HR 8818 (section 101) outlines consent requirements for data collection, it does not directly address targeted advertising to teens [1]. \n\nThus, targeted ads based on personal data are explicitly prohibited for individuals under 18.",
+    "citations": [
+      "118th Congress, HR 8818, ih, title I American Privacy Rights / section 101.",
+      "118th Congress, HR 6149, ih, section 6.",
+      "118th Congress, S 1418, is, section 3."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q22",
+    "question": "Can teens get websites to delete things they posted when they were younger?",
+    "answer": "The provided bill passages focus on defining \"personal information\" and expanding the responsibilities of operators regarding its collection, use, and disclosure [1][3]. However, they do not explicitly address whether teens can request the deletion of past posts or specify mechanisms for deletion. The term \"deletion\" appears in the bill's title, but the detailed provisions in the cited sections prioritize definitions and operational standards over deletion rights [1]. Since the passages do not cover deletion mechanisms or user-requested removal of content, the answer is: **The passages do not provide information on whether teens can request deletion of past posts** [1][3].",
+    "citations": [
+      "118th Congress, S 1418, rs, section 2.",
+      "118th Congress, S 1418, is, section 3.",
+      "118th Congress, S 2073, eas, title II Children and Teen's Online Privacy / section 201."
+    ],
+    "supported": false,
+    "minicheck": "No"
+  },
+  {
+    "question_id": "Q23",
+    "question": "Can a child be taken away from their parents just because the family is poor?",
+    "answer": "The provided bill passages do not address whether a child can be taken away from their parents due to poverty. The closest reference is the title of HR 5028, which is titled the \"Family Poverty is Not Child Neglect Act,\" but the passage only includes the short title [2], with no further details. The other bills (HR 6149 and HR 8818) focus on data privacy and social media regulations for minors, not child welfare or removal based on poverty [1], [3]. Thus, the question is not covered by the provided texts.",
+    "citations": [
+      "118th Congress, HR 6149, ih, section 5.",
+      "118th Congress, HR 5028, ih, section 1.",
+      "118th Congress, HR 8818, ih, title I American Privacy Rights / section 120."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q24",
+    "question": "Is there a plan to give researchers shared access to computing power and data for AI research?",
+    "answer": "Yes, there is a plan to provide shared access to computational resources and data for AI research. The bill findings state that the National Artificial Intelligence Research Resource Task Force recommended establishing a **National Artificial Intelligence Research Resource** to address disparities in access to computational and data resources, ensuring broader participation in AI research and development [1]. This recommendation is explicitly cited in all three bill passages [1], [2], and [3], indicating a shared plan to democratize access to these critical resources.",
+    "citations": [
+      "118th Congress, HR 5077, ih, section 2.",
+      "118th Congress, S 2714, rs, section 2.",
+      "118th Congress, S 2714, is, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q25",
+    "question": "Would federal agencies have to tell people when AI was used to make a decision about them?",
+    "answer": "Yes, federal agencies would have to disclose the use of AI in decisions affecting individuals, as mandated by the transparency requirements in the bill. Specifically, the legislation requires agencies to \"publicly disclose relevant information regarding the use of artificial intelligence to appropriate stakeholders, to the extent practicable and in accordance with any applicable law and policy\" [1]. This includes ensuring transparency about AI decision-making, while balancing protections for privacy, civil liberties, and sensitive information. Thus, agencies would need to inform affected individuals or stakeholders when AI is used in decisions about them, unless exceptions apply [1]. \n\n**Source:** [1]",
+    "citations": [
+      "118th Congress, HR 7532, ih, section 2.",
+      "118th Congress, HR 7532, rh, section 2.",
+      "118th Congress, S 1356, is, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q26",
+    "question": "Would websites have to label content made by generative AI?",
+    "answer": "Yes, websites would have to label content made by generative AI. Section 102(a)(3)(C) of S 3312 mandates that research include \"methods for displaying clear and conspicuous labels of digital content provenance to users\" [3]. Additionally, the bill requires the development of standards for authenticity and provenance, which would likely involve labeling AI-generated content. The pilot program under section 102(c) further aims to create guidelines for verifying and labeling such content. These provisions directly address the need for labeling.",
+    "citations": [
+      "118th Congress, S 3312, is, title I Artificial intelligence research and innovation / section 103.",
+      "118th Congress, S 1409, is, section 5.",
+      "118th Congress, S 3312, rs, title I Artificial intelligence research and innovation / section 102."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q27",
+    "question": "Would there be a government task force on how AI affects privacy and civil rights?",
+    "answer": "Yes, there would be a government task force on how AI affects privacy and civil rights. The AI Task Force is established under Section 2(a) of S. 1356, which mandates that the President appoint the task force to assess the privacy, civil rights, and civil liberties implications of artificial intelligence [1]. This task force includes representatives from federal agencies, civil society, and industry, with specific duties to evaluate policy gaps and recommend reforms to ensure AI use aligns with constitutional and legal protections [1]. \n\nThe other bill (HR 7532) focuses on governance requirements for AI systems but does not establish a task force specifically addressing privacy and civil rights [2].",
+    "citations": [
+      "118th Congress, S 1356, is, section 2.",
+      "118th Congress, HR 7532, rh, section 2.",
+      "118th Congress, HR 7532, ih, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q28",
+    "question": "Do you need a college degree to get a federal cybersecurity job?",
+    "answer": "The provided bill passages do not address whether a college degree is required for federal cybersecurity jobs. The text focuses on technical cybersecurity requirements, such as data encryption, access controls, and identity management systems [1], as well as the establishment of a Federal Chief Information Security Officer [3]. It does not mention educational qualifications or degree prerequisites for employment in these roles. \n\nIf the question pertains to eligibility criteria for federal cybersecurity positions, further guidance would need to be sought from official federal job postings or other statutory provisions not included in the provided passages. \n\nAnswer: The bill passages do not specify whether a college degree is required for federal cybersecurity jobs.",
+    "citations": [
+      "118th Congress, HR 4552, ih, section 18.",
+      "118th Congress, HR 4552, rh, section 11.",
+      "118th Congress, HR 4552, ih, section 19."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q29",
+    "question": "Would a federal agency have to tell a company if hackers got into information the company had to submit to the government?",
+    "answer": "The provided bill passages do not explicitly address whether a federal agency must notify a company if hackers accessed information the company submitted to the government. While the bills emphasize transparency, privacy protections, and security measures (e.g., HR 7532's requirements for disclosing AI use [1] and HR 4552's focus on privacy officer responsibilities [3]), they do not directly specify obligations for notifying third parties about cybersecurity breaches. Thus, the question cannot be answered based on the given passages. \n\nAnswer: The provided bill passages do not cover this specific requirement.",
+    "citations": [
+      "118th Congress, HR 7532, ih, section 2.",
+      "118th Congress, HR 7532, rh, section 2.",
+      "118th Congress, HR 4552, ih, section 3."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  },
+  {
+    "question_id": "Q30",
+    "question": "Would agencies have to identify which of their required reports to Congress are outdated?",
+    "answer": "Yes, agencies would have to identify which of their required reports to Congress are outdated. Under the provisions of the bill, the head of each agency must include in their budget justification materials a list of each recurring plan or report they determine to be \"outdated or duplicative\" [1](#1), [2](#2), [3](#3). This requirement is explicitly stated in section 2(b)(1)(A)(iv) of all three passages, which mandates agencies to identify such reports as part of their compliance with the legislation.",
+    "citations": [
+      "118th Congress, S 2073, eah, section 2.",
+      "118th Congress, S 2073, eas, title III Eliminating Useless Reports / section 301.",
+      "118th Congress, S 2073, rs, section 2."
+    ],
+    "supported": true,
+    "minicheck": "Yes"
+  }
+]
